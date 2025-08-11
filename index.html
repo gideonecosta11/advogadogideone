@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advocacia Gideone</title>
+  <meta name="description"
+    content="Advocacia Gideone — Defesa dos seus direitos com ética, experiência e dedicação." />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --primary-blue: #1E3A8A;
+      --accent-yellow: #FBBF24;
+      --text-dark: #222;
+      --text-muted: #555;
+      --bg-light: #ffffff;
+      --border: #ddd;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+      text-align: center;
+      scroll-behavior: smooth;
+    }
+
+    img,
+    .btn {
+      display: inline-block;
+      margin: 0 auto;
+    }
+
+    header .header {
+      background-color: #203a80;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 0 auto;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 15px 20px;
+      gap: 20px;
+    }
+
+    nav a.logo {
+      color: var(--accent-yellow);
+      font-weight: 800;
+      font-size: 1.4rem;
+      text-decoration: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: var(--accent-yellow);
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .bg-areas {
+      background-image: url(images/group_background.jpg);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      padding: 50px 0;
+      color: #fff;
+    }
+
+    h3 {
+      color: #051131;
+      margin-bottom: 10px;
+    }
+
+    .hero {
+      padding-top: 120px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      color: var(--primary-blue);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      max-width: 700px;
+      margin: 0 auto 20px;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      background: var(--primary-blue);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #162f6b;
+    }
+
+    .sobre h2,
+    .areas h2,
+    .contato h2 {
+      color: var(--primary-blue);
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .sobre p {
+      color: var(--text-muted);
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 20px;
+    }
+
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+      max-width: 1100px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .area-card {
+      border: 2px solid var(--accent-yellow);
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      background: #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s;
+    }
+
+    .area-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .area-card h3 {
+      margin-bottom: 8px;
+      color: var(--primary-blue);
+    }
+
+    .area-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      text-align: left;
+    }
+
+    input,
+    textarea {
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      font-size: 1rem;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    button {
+      background: var(--primary-blue);
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: 600;
+      width: 100%;
+    }
+
+    button:hover {
+      background: #162f6b;
+    }
+
+    footer {
+      background: var(--primary-blue);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+
+    /* Estilos da FAQ */
+    .faq {
+      max-width: 800px;
+      margin: 30px auto;
+      text-align: left;
+    }
+
+    .faq h2 {
+      color: var(--primary-blue);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 10px 0;
+    }
+
+    .faq-question {
+      background: none;
+      border: none;
+      width: 100%;
+      text-align: left;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: var(--primary-blue);
+      cursor: pointer;
+      padding: 10px 0;
+      outline: none;
+      transition: color 0.3s;
+    }
+
+    .faq-question:hover {
+      color: var(--accent-yellow);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      color: var(--text-muted);
+      padding-left: 10px;
+    }
+
+    .faq-answer p {
+      margin: 8px 0;
+    }
+
+    .faq-question.active+ .faq-answer {
+      max-height: 200px;
+      padding-top: 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="header">
+      <nav class="menu centered">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#areas">Áreas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+    <img src="images/h6_statue (1).png" alt="Estátua" />
+  </header>
+
+  
+
+  <section id="sobre" class="sobre">
+    <h2>Sobre Nós</h2>
+    <h3>Uma Paixão Pela Justiça.<br />A Experiência Para Vencer.<br />Advogados especialistas</h3>
+    <p>Somos um escritório de advocacia comprometido em fornecer serviços jurídicos excepcionais para nossos clientes.
+      Com uma experiência de quase 20 anos, nos especializamos em diversas áreas do direito, incluindo Direito Civil,
+      Direito Imobiliário, Direito de Família e Sucessões, Direito do Consumidor e Direito Bancário. Nosso destaque é a
+      Assessoria e Consultoria em Leilão de Imóveis, sendo reconhecidos como líderes nessa área.</p>
+
+    <h3>Nossa Visão</h3>
+    <p>Excelência jurídica, confiança dos clientes e soluções eficientes para alcançar resultados justos e
+      satisfatórios.</p>
+
+    <h3>Nossa Missão</h3>
+    <p>Levar a nossas clientes a melhor prestação de serviços jurídicos e estar junto dele independentemente da vitória
+      NOSSO ESCRITÓRIO</p>
+    <a href="#contato" class="btn scroll-to-form">Entrar em Contato</a>
+
+    <section>
+      <img src="images/Design sem nome.png" alt="Consulta gratuita" />
+      <br />
+      <h3>Consulta Gratuita</h3>
+      <p>Se você precisa falar com um advogado especialista, nós o aconselharemos gratuitamente, independentemente do
+        caso.</p>
+      <a href="#contato" class="btn scroll-to-form">Saiba Mais</a>
+    </section>
+
+    <section>
+      <img src="images/Design sem nome (1).png" alt="20 Anos de Experiência" />
+      <h3>20 Anos de Experiência</h3>
+      <p>São mais de 20 anos de dedicação a área jurídica, defendendo nossos clientes em todos os Estados do Brasil.</p>
+    </section>
+
+    <section>
+      <img src="images/h6_fancy_ac.jpg" alt="Escritório Físico" />
+      <h3>Escritório Físico</h3>
+      <p>Será um prazer recebê-lo em nossa sede. Mas se você não puder vir ou preferir, fazemos reuniões online.</p>
+      <a href="#contato" class="btn scroll-to-form">Entrar em Contato</a>
+    </section>
+  </section>
+
+  <!-- SEÇÃO DE ÁREAS COM FUNDO -->
+  <div class="bg-areas">
+    <section id="areas" class="areas">
+
+      <p class="subtitulo">PORQUE NOS CONTRATAR</p><br />
+      <h1>Experiência. Excelência.<br />Resultados. Confiança.</h1><br />
+      <p class="descricao">
+        Nossa equipe altamente qualificada oferece expertise jurídica, experiência comprovada e um compromisso inabalável com a defesa dos interesses dos nossos clientes.
+      </p>
+    </section>
+
+    <div class="areas-grid">
+      <div class="area-card">
+        <h3>A melhor Qualidade</h3>
+        <p>Serviço jurídico excepcional, agregando valor com qualidade, disciplina e profissionalismo.</p>
+      </div>
+
+      <div class="area-card">
+        <h3>Experiência Jurídica</h3>
+        <p>Temos os melhores advogados qualificados com muitos anos de conhecimento e experiência.</p>
+      </div>
+
+      <div class="area-card">
+        <h3>Formação</h3>
+        <p>Advogados formados e pós graduados nas mais reconhecidas universidades do Brasil. USP, PUC, FMU E Damásio</p>
+      </div>
+
+      <div class="area-card">
+        <h3>Assessoria Dedicada</h3>
+        <p>Não importa quão grandes ou pequenos sejam meus clientes, eu os aconselho da mesma maneira a encontrar uma solução</p>
+      </div>
+
+    </div>
+  </div>
+
+  <section>
+    <div class="area-card">
+      <h2>75%</h2>
+
+      <h3>Casos são desafiadores</h3>
+
+      <p>Nós sempre nos esforçamos para ganhar para nossos clientes, mesmo nos casos mais difíceis</p>
+
+    </div><br />
+    <div class="area-card">
+      <h2>100%</h2>
+
+      <h3>Clientes Satisfeitos</h3>
+      <p>Nossos clientes confiam em nós e não os decepcionamos. Avaliação google.</p>
+    </div>
+  </section>
+
+  <h5>NOSSA EXPERTISE</h5>
+  <h2>Áreas de Atuação</h2>
+  <p>Advogados Especialistas. Nossa equipe de advogados possui habilidades específicas para atender às necessidades do seu caso. Estamos prontos para ajudá-lo com prazer.</p>
+
+  <div class="areas-grid">
+    <div class="area-card">
+      <h3>Direito de Sucessões e Inventário</h3>
+      <p>Bem-vindo ao nosso escritório especialista em Direito de Sucessões e Inventário! Entendemos a importância de lidar com questões relacionadas à sucessão e inventário de forma adequada e sensível. Nossa equipe experiente está pronta para fornecer assistência jurídica abrangente em assuntos como testamentos, heranças, partilha de bens, planejamento sucessório e administração de inventários. <br />
+
+        Sabemos que essas questões podem ser complexas e emocionalmente desafiadoras, e estamos comprometidos em oferecer um serviço personalizado, buscando a justiça e a resolução eficiente dessas questões. Conte conosco para lidar com suas necessidades de direito de sucessões e inventário, garantindo uma gestão adequada e tranquila de seus bens e patrimônio familiar.</p>
+    </div>
+
+    <div class="area-card">
+      <h3>Porque preciso de um advogado especialista em direito sucessório?</h3>
+
+      <p>Um advogado especialista em sucessões é essencial para garantir a correta administração e distribuição de bens, bem como para realizar um planejamento sucessório adequado. Esse profissional possui conhecimento jurídico especializado, oferece orientação personalizada, ajuda a evitar conflitos familiares futuros e assegura que os desejos do falecido sejam respeitados de acordo com a legislação aplicável. Além disso, o planejamento sucessório adequado pode minimizar conflitos familiares futuros, proporcionando tranquilidade e segurança para você e seus entes queridos.</p>
+    </div>
+
+    <div class="area-card">
+      <h3>Sinais de que você precisa de um advogado especialista em sucessões?</h3>
+      <p>Sinais para contratar um advogado especialista em direito sucessório incluem a necessidade de criar um testamento, planejar a sucessão de bens, lidar com disputas familiares, questões de herança e administrar o inventário após a morte de um ente querido.</p>
+    </div>
+
+    <div class="area-card">
+      <h3>Qual é o papel de um advogado especialista em sucessões e inventário?</h3>
+      <p>O papel do advogado especialista em sucessões perante o cliente é fornecer orientação jurídica especializada, ajudar a planejar a sucessão de bens, redigir testamentos e lidar com disputas familiares. Perante a justiça, o advogado representa o cliente, busca a correta administração do inventário e defende os interesses do cliente em questões sucessórias. <br /><br />
+
+        Planejamento sucessório,<br />
+        Testamento,<br />
+        Inventário,<br />
+        Litígios relacionados aos bens e herança,<br />
+        Ações anulatórias de doação,<br />
+        Pareceres Jurídicos.
+      </p>
+    </div>
+
+    <div class="area-card">
+      <h3>Nosso Processo de Trabalho</h3>
+      <h2>1. Avaliar o Caso</h2>
+      <p>Análise minuciosa do seu caso, oferecendo uma avaliação precisa e estratégica para melhor atender às suas necessidades e objetivos. Iremos considerar todos os precedentes judiciais para uma solução precisa.</p>
+    </div>
+
+    <div class="area-card">
+      <h2>2. Planejamento da ação</h2>
+      <p>No planejamento da ação, nossos advogados especializados irão estrategicamente planejar cada etapa do processo, colhendo provas, documentos e depoimentos de testemunhas, a fim de fortalecer sua causa e buscar a melhor solução jurídica para o seu caso.</p>
+    </div>
+
+    <div class="area-card">
+      <h2>3. Elaboração da ação</h2>
+      <p>Com base nas informações que você nos forneceu, nossa equipe jurídica especializada irá elaborar cuidadosamente a ação, utilizando uma abordagem personalizada e estratégica. Levaremos em consideração todos os detalhes relevantes para construir um caso sólido e eficaz, buscando alcançar o melhor resultado para você.</p>
+    </div>
+
+    <div class="area-card">
+      <h2>Os clientes perguntam?</h2>
+      <p>“Descubra as respostas para as perguntas mais frequentes sobre Direito Inventário. Esclareça suas dúvidas e encontre soluções jurídicas confiáveis em nosso site.”</p>
+    </div>
+
+  </div>
+
+  <!-- Seção FAQ adicionada aqui -->
+  <section class="faq">
+    <h2>Perguntas Frequentes</h2>
+
+    <div class="faq-item">
+      <button class="faq-question" type="button">O que é inventário?</button>
+      <div class="faq-answer">
+        <p>Inventário é o procedimento legal para identificar, avaliar e distribuir os bens do falecido entre os herdeiros.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" type="button">Quando é necessário fazer o inventário?</button>
+      <div class="faq-answer">
+        <p>O inventário é necessário sempre que há bens a serem partilhados deixados pelo falecido, independentemente do valor ou tipo de propriedade.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" type="button">Qual é o prazo para iniciar o inventário?</button>
+      <div class="faq-answer">
+        <p>O prazo para iniciar o inventário varia de acordo com a legislação de cada país. Em geral, recomenda-se iniciar o processo dentro de 60 dias após o falecimento.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" type="button">Quais são os documentos necessários para iniciar o processo de inventário?</button>
+      <div class="faq-answer">
+        <p>Geralmente, são solicitados documentos como certidão de óbito, documentos de identidade dos herdeiros e falecido, certidões dos bens e outros documentos que comprovem a existência e a propriedade dos bens.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contato">
+    <h2>Fale Conosco</h2>
+    <form id="contactForm">
+      <input type="text" name="nome" id="nome" placeholder="Seu nome" required />
+      <input type="email" name="email" id="email" placeholder="Seu e-mail" required />
+      <input type="tel" name="telefone" id="telefone" placeholder="Seu telefone" />
+      <textarea name="mensagem" id="mensagem" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </section>
+
+  <footer>
+    © <span id="ano"></span> Advocacia Gideone — Todos os direitos reservados.
+  </footer>
+
+ <script>
+    // Atualizar ano no rodapé
+    document.getElementById("ano").textContent = new Date().getFullYear();
+
+    // FAQ toggle
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        button.classList.toggle('active');
+        const answer = button.nextElementSibling;
+        if (button.classList.contains('active')) {
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        } else {
+          answer.style.maxHeight = null;
+        }
+      });
+    });
+
+    // Scroll suave para os links do menu e botões
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // Scroll para o formulário nos botões "Entrar em Contato" e "Saiba Mais"
+    document.querySelectorAll('.scroll-to-form').forEach(btn => {
+      btn.addEventListener('click', e => {
+        e.preventDefault();
+        document.getElementById('contato').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Enviar formulário via WhatsApp (apenas como exemplo)
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const telefone = document.getElementById('telefone').value.trim();
+      const mensagem = document.getElementById('mensagem').value.trim();
+
+      const text = `Olá, meu nome é ${nome}. Gostaria de contato.\nEmail: ${email}\nTelefone: ${telefone}\nMensagem: ${mensagem}`;
+
+      // Número do WhatsApp no formato internacional sem espaços, só números
+      const whatsappNumber = '64992234407'; // Troque pelo número correto
+
+      const url = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(text)}`;
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+
+</html>
